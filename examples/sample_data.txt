@@ -1,0 +1,100 @@
+# Sample Data for Online Delivery Management System
+# This file contains sample data that can be used to populate the system for demonstration
+
+# Admin Account
+Admin admin Admin123
+
+# Sample Grocery Items
+1 Item Milk Grocery 2024-12-31 1L 50
+2 Item Bread Grocery 2024-12-25 Large 30
+3 Item Eggs Grocery 2024-12-20 Dozen 120
+4 Item Rice Grocery 2025-06-15 5kg 250
+5 Item Bananas Grocery 2024-12-18 1kg 80
+6 Item Chicken Grocery 2024-12-22 1kg 300
+7 Item Yogurt Grocery 2024-12-28 500g 45
+8 Item Cheese Grocery 2025-01-15 200g 150
+9 Item Tomatoes Grocery 2024-12-19 1kg 60
+10 Item Onions Grocery 2025-02-10 2kg 40
+
+# Sample Medicine Items
+11 Item Paracetamol Medicine 2025-03-15 500mg 25
+12 Item Aspirin Medicine 2025-02-20 100mg 15
+13 Item Cough_Syrup Medicine 2024-11-30 100ml 85
+14 Item Vitamin_C Medicine 2025-08-10 1000mg 120
+15 Item Ibuprofen Medicine 2025-04-25 400mg 35
+16 Item Antacid Medicine 2025-01-30 50ml 65
+17 Item Bandages Medicine 2026-12-31 Pack 25
+18 Item Thermometer Medicine 2030-01-01 Digital 450
+19 Item Hand_Sanitizer Medicine 2025-06-15 250ml 75
+20 Item Multivitamin Medicine 2025-09-20 Bottle 180
+
+# Sample Crockery Items
+21 Item Dinner_Plate Crockery Ceramic White 150
+22 Item Coffee_Mug Crockery Glass Blue 75
+23 Item Bowl_Set Crockery Steel Silver 300
+24 Item Wine_Glass Crockery Crystal Clear 200
+25 Item Serving_Tray Crockery Wood Brown 250
+26 Item Tea_Cup Crockery Porcelain Pink 90
+27 Item Salad_Bowl Crockery Plastic Green 45
+28 Item Cutlery_Set Crockery Steel Silver 400
+29 Item Water_Bottle Crockery Glass Blue 120
+30 Item Storage_Container Crockery Plastic Clear 80
+
+# Sample Dispatchers
+1 Dispatcher John_Smith Dispatch123
+2 Dispatcher Sarah_Johnson Deliver456
+3 Dispatcher Mike_Wilson Courier789
+4 Dispatcher Emma_Davis Transport321
+5 Dispatcher David_Brown Delivery654
+
+# Sample Customers
+1 Customer alice_customer Customer123 15-12-2024
+2 Customer bob_buyer Buyer789 16-12-2024
+3 Customer charlie_client Client456 17-12-2024
+4 Customer diana_shopper Shopper321 18-12-2024
+5 Customer edward_user User987 19-12-2024
+
+# Sample Orders
+1 Order 1 1 15-12-2024 1 3 22
+2 Order 2 2 16-12-2024 2 11
+3 Order 3 3 17-12-2024 4 14 21 23
+4 Order 4 4 18-12-2024 5 6 12 25
+5 Order 5 5 19-12-2024 7 8 9 15 27
+
+# Data Format Explanation:
+# 
+# Admin: Admin username password
+# Items: ID Item name category attribute1 attribute2 price
+#   - Grocery: ID Item name Grocery expiry_date size price
+#   - Medicine: ID Item name Medicine expiry_date potency price
+#   - Crockery: ID Item name Crockery material color price
+# 
+# Dispatchers: ID Dispatcher name password
+# Customers: ID Customer name password date_of_arrival
+# Orders: ID Order customer_id dispatcher_id date item1 item2 item3 ...
+
+# Usage Instructions:
+# 1. Copy the relevant lines from this file to src/Store.txt
+# 2. Or use this as reference when manually entering data through the application
+# 3. The system will automatically load this data on startup if present in Store.txt
+
+# Business Scenarios Covered:
+# - Diverse product categories (Grocery, Medicine, Crockery)
+# - Various price points (₹15 to ₹450)
+# - Different expiry dates (some expired for testing removal)
+# - Multiple dispatchers for load distribution
+# - Sample customers with different arrival dates
+# - Various order patterns (single item to multiple items)
+
+# Testing Scenarios:
+# - Expired items: Eggs (2024-12-20), Bananas (2024-12-18), Tomatoes (2024-12-19)
+# - High-value items: Thermometer (₹450), Cutlery_Set (₹400)
+# - Low-value items: Aspirin (₹15), Bandages (₹25)
+# - Bulk orders: Order 3 (4 items), Order 5 (5 items)
+# - Single item orders: Order 2 (2 items)
+
+# Performance Testing:
+# - 30 items across 3 categories
+# - 5 dispatchers for load balancing
+# - 5 customers for queue testing
+# - 5 orders for transaction processing
