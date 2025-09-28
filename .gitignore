@@ -1,0 +1,107 @@
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+ods
+ods_debug
+ods_release
+ods_profile
+test_runner
+
+# Build directories
+build/
+bin/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Data files (keep sample data but ignore runtime data)
+src/Store.txt
+data/*.txt
+*.log
+
+# Coverage files
+*.gcov
+*.gcda
+*.gcno
+coverage.info
+coverage/
+
+# Profiling files
+gmon.out
+profile.txt
+*.prof
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Package files
+*.tar.gz
+*.zip
+*.rar
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile.cmake
+
+# Doxygen documentation
+docs/html/
+docs/latex/
+docs/xml/
+
+# Test results
+test_results/
+*.xml
+*.junit
+
+# Memory check results
+valgrind_output.txt
+*.memcheck
+
+# Static analysis results
+cppcheck_results.txt
+*.analysis
